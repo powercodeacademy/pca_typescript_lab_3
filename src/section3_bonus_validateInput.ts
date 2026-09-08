@@ -5,3 +5,14 @@
 //
 // Return `true` if the input is valid, otherwise return `false`.
 // Use type narrowing (`typeof`, `in`) to handle each case.
+function validateInput(input: string | number | object): boolean {
+  if(typeof input === "string") {
+    return input.length > 0
+  } else if(typeof input === "number") {
+    return input > 0
+  } else if(typeof input === "object" && input !== null) {
+    return "valid" in input && input.valid
+  }
+
+  return false
+}
