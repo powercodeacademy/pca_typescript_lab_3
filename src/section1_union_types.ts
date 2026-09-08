@@ -9,3 +9,13 @@
 // Example:
 // toUpperOrFixed("hello") ➞ "HELLO"
 // toUpperOrFixed(3.14159) ➞ "3.14"
+
+let input: string | number = "hello"
+
+function toUpperOrFixed(value: string | number): string {
+  if (typeof value === "string") {
+    return value.toUpperCase()
+  } else {
+    return value.toFixed(2)
+  }
+}
